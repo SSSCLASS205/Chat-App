@@ -1,0 +1,25 @@
+# 💬 Fullstack Real-Time Chat App
+
+A fullstack chat application that supports real-time messaging using WebSockets (Socket.io), user authentication, and full CRUD operations. Built with Node.js, Express, MongoDB, and a frontend using React.
+
+---
+
+## 🚀 Features
+
+- 🔐 **JWT Authentication** (Sign up / Login / Logout)
+- 💬 **Real-Time Chat** using Socket.io
+- 📄 **CRUD Operations** (Users, Messages, Chat Rooms)
+- 🧠 **MongoDB** for data persistence
+- 📦 **RESTful API** for scalable backend
+- 🌐 **Frontend**: Built with React (or vanilla JS)
+
+---
+
+## 🛠️ Tech Stack
+
+- **Backend:** Node.js, Express, MongoDB, Socket.io, JWT
+- **Frontend:** React
+- **Database:** MongoDB
+- **Real-time:** WebSocket (Socket.io)
+- **Auth:** JWT (Access/Refresh Tokens)
+
